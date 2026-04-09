@@ -71,7 +71,7 @@ Total Procedures Count = DISTINCTCOUNT(Fact_Table[TransactionID])
 
 
 
-**Key Insights and Recommendations.**
+**Key Insights.**
 
 •	There is a positive correlation between the transactions’ frequency and revenue generation, and after a steadily increasing revenues trend in the first two years, transactions collapsed by 68% from late 2022 into 2023, a sustained decline which suggests a structural contraction in operational capacity or patient referral pipelines.
 
@@ -83,6 +83,9 @@ Total Procedures Count = DISTINCTCOUNT(Fact_Table[TransactionID])
 
 •	The doctor-to-patient coverage was lower in the top three specialty than in the other three.
 
+
+**Recommendations.**
+
 •	To improve all-around efficiency, the hospital must optimise the supply chain and operating room scheduling for high-revenue categories to widen the profit margin.
 
 •	The hospital should allocate more resources toward high-volume, high-margin specialties to balance the financial risk of complex surgeries.
@@ -91,3 +94,4 @@ Total Procedures Count = DISTINCTCOUNT(Fact_Table[TransactionID])
 
 •	The hospital must push more efforts toward patient referral pipelines.
 
+•	The hospital should consider offering more treatment procedures especially in areas not currently covered but viable.
